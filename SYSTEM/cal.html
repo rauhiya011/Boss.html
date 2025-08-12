@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<bodySawa! Hapa kuna mfano rahisi wa *calculator* ya kawaida kwa kutumia *Python*:
+
+```python
+def calculator():
+    print("Karibu kwenye calculator!")
+    num1 = float(input("Ingiza namba ya kwanza: "))
+    operator = input("Chagua operesheni (+, -, *, /): ")
+    num2 = float(input("Ingiza namba ya pili: "))
+
+    if operator == "+":
+        result = num1 + num2
+    elif operator == "-":
+        result = num1 - num2
+    elif operator == "*":
+        result = num1 * num2
+    elif operator == "/":
+        if num2 != 0:
+            result = num1 / num2
+        else:
+            result = "Huwezi kugawanya kwa sifuri!"
+    else:
+        result = "Operesheni haijulikani."
+
+    print("Matokeo ni:", result)
+
+Kuita function
+calculator()
+```
+
+Unataka nifanye mfano wa calculator ya kivitu gani? (mfano: GUI, kivy, JavaScript, au ndani ya app?)</body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>

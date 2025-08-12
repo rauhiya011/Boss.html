@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title></title>
+</head>
+<body>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration System</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 40px;
+    }
+    label, input {
+      display: block;
+      margin: 10px 0;
+    }
+    #studentsList {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Registration Form</h2>
+
+  <label>Full Name:</label>
+  <input type="text" id="name">
+
+  <label>Student ID:</label>
+  <input type="text" id="studentId">
+
+  <label>Course:</label>
+  <input type="text" id="course">
+
+  <button onclick="registerStudent()">Register</button>
+
+  <h3>Registered Students:</h3>
+  <ul id="studentsList"></ul>
+
+  <script>
+    function registerStudent() {
+      let name = document.getElementById("name").value;
+      let id = document.getElementById("studentId").value;
+      let course = document.getElementById("course").value;
+
+      if (name && id && course) {
+        let li = document.createElement("li");
+        li.textContent = `Name: name, ID:{id}, Course: ${course}`;
+        document.getElementById("studentsList").appendChild(li);
+
+        // Clear inputs</body>document.getElementById("name").value = "";
+        
+  
+    
+      
+    
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+        
+        
+  <h1>
+    
+  </h1>
+</body>
+</html>
